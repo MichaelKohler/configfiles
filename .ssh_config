@@ -3,17 +3,17 @@ Host hg.mozilla.org
   User me@michaelkohler.info
   IdentityFile ~/.ssh/id_rsa
 
-Host pi
+Host pi pi.local
   User pi
   IdentityFile ~/.ssh/id_ed25519
   SetEnv TERM=xterm-256color
 
-Host pi-ai
+Host pi-ai pi-ai.local
   User pi
   IdentityFile ~/.ssh/id_ed25519
   SetEnv TERM=xterm-256color
 
-Host pine
+Host pine pine.local
   User pine
   IdentityFile ~/.ssh/id_ed25519
   SetEnv TERM=xterm-256color
