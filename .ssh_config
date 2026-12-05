@@ -5,20 +5,20 @@ Host hg.mozilla.org
 
 Host pi pi.local
   User pi
-  IdentityFile ~/.ssh/id_ed25519
+  IdentityFile ~/.ssh/id_ecdsa
   SetEnv TERM=xterm-256color
 
 Host pi-ai pi-ai.local
   User pi
-  IdentityFile ~/.ssh/id_ed25519
+  IdentityFile ~/.ssh/id_ecdsa
   SetEnv TERM=xterm-256color
 
 Host pine pine.local
   User pine
-  IdentityFile ~/.ssh/id_ed25519
+  IdentityFile ~/.ssh/id_ecdsa
   SetEnv TERM=xterm-256color
 
 Host strato.michael.network
   User michael
-  IdentityFile ~/.ssh/id_ed25519
+  IdentityFile ~/.ssh/id_ecdsa
   SetEnv TERM=xterm-256color
