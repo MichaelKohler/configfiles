@@ -7,7 +7,6 @@ setopt share_history
 setopt hist_find_no_dups
 setopt hist_ignore_space
 setopt hist_save_no_dups
-
 setopt autocd autopushd
 
 # PLUGINS
@@ -30,7 +29,6 @@ alias ll="ls -al --color=auto"
 export VOLTA_HOME="$HOME/.volta"
 
 export PATH="$VOLTA_HOME/bin:$HOME/.cargo/bin:/usr/local/bin:/sbin:/usr/sbin:/usr/bin:$HOME/.local/bin:/snap/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/opt/homebrew/bin:/opt/homebrew/sbin:$PATH"
-export PATH="/home/mkohler/.mozbuild/git-cinnabar:$PATH"
 export PATH="/Applications/Visual Studio Code.app/Contents/Resources/app/bin:$PATH"
 
 export GPG_TTY=$(tty)
@@ -49,4 +47,3 @@ case ":$PATH:" in
   *":$PNPM_HOME:"*) ;;
   *) export PATH="$PNPM_HOME:$PATH" ;;
 esac
-# pnpm end
